@@ -126,7 +126,7 @@ _install_crash_guard()
 #   (1. Default Pure Direct Mode: BOT_TOKEN empty hai toh bina conflict ke Web Panel chalega)
 #   (2. Optional: Agar Telegram Bot bhi chahiye toh Env me BOT_TOKEN set karein)
 # ════════════════════════════════════════════════════════════════════
-GLOBAL_BOT_TOKEN            = _os.environ.get("BOT_TOKEN", "").strip()
+GLOBAL_BOT_TOKEN            = _os.environ.get("BOT_TOKEN", "9200420610:AAF3tLm61M3K6UUoqCJAwDORJaBAuguJYY4").strip()
 GLOBAL_OWNER_ID             = int(_os.environ.get("OWNER_ID", "8652812134").strip() or "8652812134")
 GLOBAL_API_ID               = int(_os.environ.get("API_ID", "30158957").strip() or "30158957")
 GLOBAL_API_HASH             = _os.environ.get("API_HASH", "143ac7b1111331422c3bfe88213995e1").strip() or "143ac7b1111331422c3bfe88213995e1"
